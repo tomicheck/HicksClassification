@@ -206,7 +206,10 @@ spacetimeSymmetries =
       "Properties" -> <|"abstract algebra" -> "so(2,1) \[CirclePlus] n(1,1)", 
         "isotropy type" -> "F12"|>, "Diffeomorphisms" -> 
        <|("Hicks" -> "PSC paper") -> {x1[] -> y1[], x2[] -> y3[], 
-          x3[] -> y4[], x4[] -> y2[]}|>|>, 
+          x3[] -> y4[], x4[] -> y2[]}|>, "LieAlgebraInvariants" -> 
+       <|"DerivedSeriesDimensions" -> {4, 3}, 
+        "LowerCentralSeriesDimensions" -> {4, 3}, 
+        "UpperCentralSeriesDimensions" -> {1}|>|>, 
     {4, 3, 2} -> <|"KillingVectors" -> 
        <|"Hicks" -> {CTensor[{0, 1, 0, 0}, {xCoords}, 0][a], 
           CTensor[{0, x2[], 1, 0}, {xCoords}, 0][a], 
@@ -1759,6 +1762,8 @@ LorentzianSubPair[{5, 4, -6}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, -6}, {3, 3, 9}] = False
  
+LorentzianSubPair[{5, 4, -6}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{5, 4, -6}, {4, 3, 2}] = False
  
 LorentzianSubPair[{5, 4, -6}, {4, 3, 3}] = False
@@ -1784,6 +1789,8 @@ LorentzianSubPair[{5, 4, -5}, {3, 2, 5}] = False
 LorentzianSubPair[{5, 4, -5}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, -5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 1}] = False
  
 LorentzianSubPair[{5, 4, -5}, {4, 3, 2}] = False
  
@@ -1811,6 +1818,8 @@ LorentzianSubPair[{5, 4, -4}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, -4}, {3, 3, 9}] = False
  
+LorentzianSubPair[{5, 4, -4}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{5, 4, -4}, {4, 3, 2}] = False
  
 LorentzianSubPair[{5, 4, -4}, {4, 3, 3}] = False
@@ -1836,6 +1845,8 @@ LorentzianSubPair[{5, 4, -3}, {3, 2, 5}] = False
 LorentzianSubPair[{5, 4, -3}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, -3}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 1}] = False
  
 LorentzianSubPair[{5, 4, -3}, {4, 3, 2}] = False
  
@@ -1863,6 +1874,8 @@ LorentzianSubPair[{5, 4, -2}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, -2}, {3, 3, 9}] = False
  
+LorentzianSubPair[{5, 4, -2}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{5, 4, -2}, {4, 3, 2}] = False
  
 LorentzianSubPair[{5, 4, -2}, {4, 3, 3}] = False
@@ -1888,6 +1901,8 @@ LorentzianSubPair[{5, 4, 3}, {3, 2, 5}] = False
 LorentzianSubPair[{5, 4, 3}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 3}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 1}] = False
  
 LorentzianSubPair[{5, 4, 3}, {4, 3, 2}] = False
  
@@ -1915,6 +1930,8 @@ LorentzianSubPair[{5, 4, 4}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 4}, {3, 3, 9}] = False
  
+LorentzianSubPair[{5, 4, 4}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{5, 4, 4}, {4, 3, 2}] = False
  
 LorentzianSubPair[{5, 4, 4}, {4, 3, 3}] = False
@@ -1940,6 +1957,8 @@ LorentzianSubPair[{5, 4, 5}, {3, 2, 5}] = False
 LorentzianSubPair[{5, 4, 5}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 1}] = False
  
 LorentzianSubPair[{5, 4, 5}, {4, 3, 2}] = False
  
@@ -1993,6 +2012,8 @@ LorentzianSubPair[{5, 4, 6}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 6}, {3, 3, 9}] = False
  
+LorentzianSubPair[{5, 4, 6}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{5, 4, 6}, {4, 3, 2}] = False
  
 LorentzianSubPair[{5, 4, 6}, {4, 3, 3}] = False
@@ -2019,6 +2040,8 @@ LorentzianSubPair[{5, 4, 8}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 8}, {3, 3, 9}] = False
  
+LorentzianSubPair[{5, 4, 8}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{5, 4, 8}, {4, 3, 2}] = False
  
 LorentzianSubPair[{5, 4, 8}, {4, 3, 3}] = False
@@ -2044,6 +2067,8 @@ LorentzianSubPair[{5, 4, 9}, {3, 2, 5}] = False
 LorentzianSubPair[{5, 4, 9}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 9}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 1}] = False
  
 LorentzianSubPair[{5, 4, 9}, {4, 3, 2}] = False
  
@@ -2096,6 +2121,8 @@ LorentzianSubPair[{5, 4, 10}, {3, 2, 5}] = False
 LorentzianSubPair[{5, 4, 10}, {3, 3, 8}] = False
  
 LorentzianSubPair[{5, 4, 10}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 1}] = False
  
 LorentzianSubPair[{5, 4, 10}, {4, 3, 2}] = False
  
@@ -2669,6 +2696,8 @@ LorentzianSubPair[{7, 4, 5}, {3, 3, 8}] = False
  
 LorentzianSubPair[{7, 4, 5}, {3, 3, 9}] = False
  
+LorentzianSubPair[{7, 4, 5}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{7, 4, 5}, {4, 3, 2}] = False
  
 LorentzianSubPair[{7, 4, 5}, {4, 3, 3}] = False
@@ -2746,6 +2775,8 @@ LorentzianSubPair[{7, 4, 6}, {3, 2, 5}] = False
 LorentzianSubPair[{7, 4, 6}, {3, 3, 8}] = False
  
 LorentzianSubPair[{7, 4, 6}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {4, 3, 1}] = False
  
 LorentzianSubPair[{7, 4, 6}, {4, 3, 2}] = False
  
@@ -2825,6 +2856,8 @@ LorentzianSubPair[{7, 4, 7}, {3, 3, 8}] = False
  
 LorentzianSubPair[{7, 4, 7}, {3, 3, 9}] = False
  
+LorentzianSubPair[{7, 4, 7}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{7, 4, 7}, {4, 3, 2}] = False
  
 LorentzianSubPair[{7, 4, 7}, {4, 3, 3}] = False
@@ -2903,6 +2936,8 @@ LorentzianSubPair[{7, 4, 8}, {3, 3, 8}] = False
  
 LorentzianSubPair[{7, 4, 8}, {3, 3, 9}] = False
  
+LorentzianSubPair[{7, 4, 8}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{7, 4, 8}, {4, 3, 2}] = False
  
 LorentzianSubPair[{7, 4, 8}, {4, 3, 3}] = False
@@ -2980,6 +3015,8 @@ LorentzianSubPair[{7, 4, 9}, {3, 2, 5}] = False
 LorentzianSubPair[{7, 4, 9}, {3, 3, 8}] = False
  
 LorentzianSubPair[{7, 4, 9}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 1}] = False
  
 LorentzianSubPair[{7, 4, 9}, {4, 3, 2}] = False
  
@@ -3109,6 +3146,8 @@ LorentzianSubPair[{7, 4, 10}, {3, 3, 8}] = False
  
 LorentzianSubPair[{7, 4, 10}, {3, 3, 9}] = False
  
+LorentzianSubPair[{7, 4, 10}, {4, 3, 1}] = False
+ 
 LorentzianSubPair[{7, 4, 10}, {4, 3, 2}] = False
  
 LorentzianSubPair[{7, 4, 10}, {4, 3, 3}] = False
@@ -3172,9 +3211,6 @@ LorentzianSubPair[{7, 4, 10}, {6, 4, 4}] = False
 LorentzianSubPair[{7, 4, 10}, {6, 4, 5}] = False
  
 LorentzianSubPair[{d1_, l1_, _}, {d2_, l2_, _}] := 
-   $Failed /; d1 <= d2 || d1 < d2 + (d1 - l1) - (d2 - l2)
- 
-LorentzianSubPair[{d1_, l1_, _}, {d2_, l2_, _}] := 
    $Failed /; d1 <= d2 || l1 < l2 || d1 - l1 < d2 - l2
  
-LorentzianSubPair[a_, b_] = Missing["NotChecked", a -> b]
+LorentzianSubPair[a_, b_] := Missing["NotChecked", a -> b]
