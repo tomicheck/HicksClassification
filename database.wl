@@ -1503,6 +1503,642 @@ n(1,1)", "isotropy type" -> "F15"|>, "LieAlgebraInvariants" ->
       "LieAlgebraInvariants" -> <|"DerivedSeriesDimensions" -> 
          {7, 6, 5, 4, 3, 2, 1, 0}, "LowerCentralSeriesDimensions" -> {7, 6}, 
         "UpperCentralSeriesDimensions" -> {0}|>|>|>
+LorentzianSubPair[{4, 3, 5}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 5}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 5}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 5}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 6}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 6}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 6}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 6}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 6}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 7}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 7}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 7}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 7}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 7}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 10}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 10}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 10}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 10}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 10}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 11}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 11}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 11}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 11}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 11}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 12}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 12}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 12}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 12}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 12}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 13}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 13}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 13}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 13}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 13}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 14}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 14}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 14}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 14}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 14}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 15}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 15}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 15}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 15}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 15}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 16}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 16}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 16}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 16}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 16}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 17}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 17}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 17}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 17}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 17}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 18}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 18}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 18}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 18}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 18}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 2, 1}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 2, 4}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 1}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 4}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 5}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 6}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 7}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 3, 19}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 3}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 3}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 4}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 4}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 5}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 6}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 6}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 7}, {3, 3, 4}] = False
+ 
+LorentzianSubPair[{4, 4, 7}, {3, 3, 5}] = False
+ 
+LorentzianSubPair[{4, 4, 7}, {3, 3, 6}] = False
+ 
+LorentzianSubPair[{4, 4, 7}, {3, 3, 7}] = False
+ 
+LorentzianSubPair[{4, 4, 7}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 7}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 8}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 8}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 1}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 4}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 5}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 6}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 7}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 9}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 10}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 10}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 11}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 11}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 12}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 12}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 13}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 13}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 14}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 14}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 15}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 15}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 16}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 16}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 17}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 17}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 18}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 18}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 19}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 19}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 20}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 20}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 21}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 21}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 22}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 22}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{4, 4, 23}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{4, 4, 23}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, -6}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, -5}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, -4}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, -3}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, -2}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 3}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 4}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 10}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 14}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 15}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 16}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 17}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 18}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 16}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 17}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 18}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 21}] = False
+ 
+LorentzianSubPair[{5, 4, 5}, {4, 4, 22}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 6}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 8}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 10}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 14}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 15}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 16}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 17}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 18}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 16}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 17}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 18}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 21}] = False
+ 
+LorentzianSubPair[{5, 4, 9}, {4, 4, 22}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {3, 2, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 5}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 8}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 9}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 10}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 14}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 15}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 16}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 17}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 18}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 16}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 17}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 18}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 20}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 21}] = False
+ 
+LorentzianSubPair[{5, 4, 10}, {4, 4, 22}] = False
+ 
 LorentzianSubPair[{6, 3, 1}, {3, 2, 4}] = False
  
 LorentzianSubPair[{6, 3, 1}, {3, 2, 5}] = False
@@ -2021,9 +2657,23 @@ LorentzianSubPair[{7, 4, 4}, {6, 4, 5}] = False
  
 LorentzianSubPair[{7, 4, 4}, {6, 4, 6}] = False
  
+LorentzianSubPair[{7, 4, 5}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {3, 2, 3}] = False
+ 
 LorentzianSubPair[{7, 4, 5}, {3, 2, 4}] = False
  
 LorentzianSubPair[{7, 4, 5}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {4, 3, 4}] = False
  
 LorentzianSubPair[{7, 4, 5}, {4, 3, 8}] = False
  
@@ -2035,6 +2685,22 @@ LorentzianSubPair[{7, 4, 5}, {4, 3, 11}] = False
  
 LorentzianSubPair[{7, 4, 5}, {4, 3, 12}] = False
  
+LorentzianSubPair[{7, 4, 5}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {5, 4, -4}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {5, 4, -2}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {5, 4, -1}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {5, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {5, 4, 2}] = False
+ 
 LorentzianSubPair[{7, 4, 5}, {5, 4, 6}] = False
  
 LorentzianSubPair[{7, 4, 5}, {5, 4, 7}] = False
@@ -2042,6 +2708,22 @@ LorentzianSubPair[{7, 4, 5}, {5, 4, 7}] = False
 LorentzianSubPair[{7, 4, 5}, {5, 4, 8}] = False
  
 LorentzianSubPair[{7, 4, 5}, {5, 4, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {5, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 3, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 3, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 3, 6}] = False
+ 
+LorentzianSubPair[{7, 4, 5}, {6, 4, -1}] = False
  
 LorentzianSubPair[{7, 4, 5}, {6, 4, 1}] = False
  
@@ -2053,9 +2735,23 @@ LorentzianSubPair[{7, 4, 5}, {6, 4, 4}] = False
  
 LorentzianSubPair[{7, 4, 5}, {6, 4, 5}] = False
  
+LorentzianSubPair[{7, 4, 6}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {3, 2, 3}] = False
+ 
 LorentzianSubPair[{7, 4, 6}, {3, 2, 4}] = False
  
 LorentzianSubPair[{7, 4, 6}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {4, 3, 4}] = False
  
 LorentzianSubPair[{7, 4, 6}, {4, 3, 8}] = False
  
@@ -2067,6 +2763,22 @@ LorentzianSubPair[{7, 4, 6}, {4, 3, 11}] = False
  
 LorentzianSubPair[{7, 4, 6}, {4, 3, 12}] = False
  
+LorentzianSubPair[{7, 4, 6}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {5, 4, -4}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {5, 4, -2}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {5, 4, -1}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {5, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {5, 4, 2}] = False
+ 
 LorentzianSubPair[{7, 4, 6}, {5, 4, 6}] = False
  
 LorentzianSubPair[{7, 4, 6}, {5, 4, 7}] = False
@@ -2074,6 +2786,22 @@ LorentzianSubPair[{7, 4, 6}, {5, 4, 7}] = False
 LorentzianSubPair[{7, 4, 6}, {5, 4, 8}] = False
  
 LorentzianSubPair[{7, 4, 6}, {5, 4, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {5, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 3, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 3, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 3, 6}] = False
+ 
+LorentzianSubPair[{7, 4, 6}, {6, 4, -1}] = False
  
 LorentzianSubPair[{7, 4, 6}, {6, 4, 1}] = False
  
@@ -2085,9 +2813,23 @@ LorentzianSubPair[{7, 4, 6}, {6, 4, 4}] = False
  
 LorentzianSubPair[{7, 4, 6}, {6, 4, 5}] = False
  
+LorentzianSubPair[{7, 4, 7}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {3, 2, 3}] = False
+ 
 LorentzianSubPair[{7, 4, 7}, {3, 2, 4}] = False
  
 LorentzianSubPair[{7, 4, 7}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {4, 3, 4}] = False
  
 LorentzianSubPair[{7, 4, 7}, {4, 3, 8}] = False
  
@@ -2099,6 +2841,22 @@ LorentzianSubPair[{7, 4, 7}, {4, 3, 11}] = False
  
 LorentzianSubPair[{7, 4, 7}, {4, 3, 12}] = False
  
+LorentzianSubPair[{7, 4, 7}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {5, 4, -4}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {5, 4, -2}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {5, 4, -1}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {5, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {5, 4, 2}] = False
+ 
 LorentzianSubPair[{7, 4, 7}, {5, 4, 6}] = False
  
 LorentzianSubPair[{7, 4, 7}, {5, 4, 7}] = False
@@ -2106,6 +2864,22 @@ LorentzianSubPair[{7, 4, 7}, {5, 4, 7}] = False
 LorentzianSubPair[{7, 4, 7}, {5, 4, 8}] = False
  
 LorentzianSubPair[{7, 4, 7}, {5, 4, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {5, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 3, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 3, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 3, 6}] = False
+ 
+LorentzianSubPair[{7, 4, 7}, {6, 4, -1}] = False
  
 LorentzianSubPair[{7, 4, 7}, {6, 4, 1}] = False
  
@@ -2117,9 +2891,23 @@ LorentzianSubPair[{7, 4, 7}, {6, 4, 4}] = False
  
 LorentzianSubPair[{7, 4, 7}, {6, 4, 5}] = False
  
+LorentzianSubPair[{7, 4, 8}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {3, 2, 3}] = False
+ 
 LorentzianSubPair[{7, 4, 8}, {3, 2, 4}] = False
  
 LorentzianSubPair[{7, 4, 8}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {4, 3, 4}] = False
  
 LorentzianSubPair[{7, 4, 8}, {4, 3, 8}] = False
  
@@ -2131,6 +2919,22 @@ LorentzianSubPair[{7, 4, 8}, {4, 3, 11}] = False
  
 LorentzianSubPair[{7, 4, 8}, {4, 3, 12}] = False
  
+LorentzianSubPair[{7, 4, 8}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {5, 4, -4}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {5, 4, -2}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {5, 4, -1}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {5, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {5, 4, 2}] = False
+ 
 LorentzianSubPair[{7, 4, 8}, {5, 4, 6}] = False
  
 LorentzianSubPair[{7, 4, 8}, {5, 4, 7}] = False
@@ -2138,6 +2942,22 @@ LorentzianSubPair[{7, 4, 8}, {5, 4, 7}] = False
 LorentzianSubPair[{7, 4, 8}, {5, 4, 8}] = False
  
 LorentzianSubPair[{7, 4, 8}, {5, 4, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {5, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 3, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 3, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 3, 6}] = False
+ 
+LorentzianSubPair[{7, 4, 8}, {6, 4, -1}] = False
  
 LorentzianSubPair[{7, 4, 8}, {6, 4, 1}] = False
  
@@ -2149,9 +2969,25 @@ LorentzianSubPair[{7, 4, 8}, {6, 4, 4}] = False
  
 LorentzianSubPair[{7, 4, 8}, {6, 4, 5}] = False
  
+LorentzianSubPair[{7, 4, 9}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {3, 2, 3}] = False
+ 
 LorentzianSubPair[{7, 4, 9}, {3, 2, 4}] = False
  
 LorentzianSubPair[{7, 4, 9}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 5}] = False
  
 LorentzianSubPair[{7, 4, 9}, {4, 3, 8}] = False
  
@@ -2163,6 +2999,68 @@ LorentzianSubPair[{7, 4, 9}, {4, 3, 11}] = False
  
 LorentzianSubPair[{7, 4, 9}, {4, 3, 12}] = False
  
+LorentzianSubPair[{7, 4, 9}, {4, 3, 14}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 15}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 16}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 17}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 18}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 10}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 12}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 13}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 14}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 15}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 16}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 17}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 18}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 21}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {4, 4, 22}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, -6}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, -5}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, -4}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, -3}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, -2}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, -1}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 5}] = False
+ 
 LorentzianSubPair[{7, 4, 9}, {5, 4, 6}] = False
  
 LorentzianSubPair[{7, 4, 9}, {5, 4, 7}] = False
@@ -2170,6 +3068,24 @@ LorentzianSubPair[{7, 4, 9}, {5, 4, 7}] = False
 LorentzianSubPair[{7, 4, 9}, {5, 4, 8}] = False
  
 LorentzianSubPair[{7, 4, 9}, {5, 4, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 10}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {5, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 3, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 3, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 3, 6}] = False
+ 
+LorentzianSubPair[{7, 4, 9}, {6, 4, -1}] = False
  
 LorentzianSubPair[{7, 4, 9}, {6, 4, 1}] = False
  
@@ -2181,9 +3097,23 @@ LorentzianSubPair[{7, 4, 9}, {6, 4, 4}] = False
  
 LorentzianSubPair[{7, 4, 9}, {6, 4, 5}] = False
  
+LorentzianSubPair[{7, 4, 10}, {3, 2, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {3, 2, 3}] = False
+ 
 LorentzianSubPair[{7, 4, 10}, {3, 2, 4}] = False
  
 LorentzianSubPair[{7, 4, 10}, {3, 2, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {3, 3, 8}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {3, 3, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {4, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {4, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {4, 3, 4}] = False
  
 LorentzianSubPair[{7, 4, 10}, {4, 3, 8}] = False
  
@@ -2195,6 +3125,18 @@ LorentzianSubPair[{7, 4, 10}, {4, 3, 11}] = False
  
 LorentzianSubPair[{7, 4, 10}, {4, 3, 12}] = False
  
+LorentzianSubPair[{7, 4, 10}, {4, 3, 20}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {4, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {4, 4, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {5, 4, -1}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {5, 4, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {5, 4, 2}] = False
+ 
 LorentzianSubPair[{7, 4, 10}, {5, 4, 6}] = False
  
 LorentzianSubPair[{7, 4, 10}, {5, 4, 7}] = False
@@ -2202,6 +3144,22 @@ LorentzianSubPair[{7, 4, 10}, {5, 4, 7}] = False
 LorentzianSubPair[{7, 4, 10}, {5, 4, 8}] = False
  
 LorentzianSubPair[{7, 4, 10}, {5, 4, 9}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {5, 4, 11}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 3, 1}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 3, 2}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 3, 3}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 3, 4}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 3, 5}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 3, 6}] = False
+ 
+LorentzianSubPair[{7, 4, 10}, {6, 4, -1}] = False
  
 LorentzianSubPair[{7, 4, 10}, {6, 4, 1}] = False
  
